@@ -33,10 +33,10 @@ The app keeps a limited working log of recent replies and answered posts. Older 
 
 ## Data deletion
 
-To have data about you deleted, write to [t.me/vnzhbelarus](https://t.me/vnzhbelarus) and give your Threads username and, if you can, a link to the post or reply. Records linked to that username will be deleted.
+To have data about you deleted, contact us through [migavto.by/contacts](https://migavto.by/contacts) and give your Threads username and, if you can, a link to the post or reply. Records linked to that username will be deleted.
 
 If you delete your post or reply on Threads, the app can no longer read it there.
 
 ## Contact
 
-[t.me/vnzhbelarus](https://t.me/vnzhbelarus)
+[migavto.by/contacts](https://migavto.by/contacts)
